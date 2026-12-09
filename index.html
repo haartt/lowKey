@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>lowKey — Key &amp; BPM Finder</title>
+<meta name="description" content="Find the musical key and BPM of your audio files. On-device, private, for iPhone, iPad and Mac.">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<style>
+  :root { color-scheme: light dark; --bg:#fff; --fg:#1d1d1f; --muted:#6e6e73; --card:#f5f5f7; --line:#d2d2d7; --link:#0066cc; }
+  @media (prefers-color-scheme: dark) { :root { --bg:#000; --fg:#f5f5f7; --muted:#a1a1a6; --card:#1c1c1e; --line:#38383a; --link:#2997ff; } }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:17px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif; -webkit-font-smoothing:antialiased; }
+  a { color:var(--link); text-decoration:none; } a:hover { text-decoration:underline; }
+  .wrap { max-width:980px; margin:0 auto; padding:0 22px; }
+  nav { border-bottom:1px solid var(--line); }
+  nav .wrap { display:flex; align-items:center; justify-content:space-between; height:52px; font-size:14px; }
+  nav .brand { display:flex; align-items:center; gap:8px; color:var(--fg); font-weight:600; }
+  nav .brand img { width:24px; height:24px; border-radius:22.37%; }
+  nav .links { display:flex; gap:22px; }
+  nav .links a { color:var(--muted); }
+  .hero { text-align:center; padding:72px 0 40px; }
+  .hero img.icon { width:128px; height:128px; border-radius:22.37%; box-shadow:0 8px 24px rgba(0,0,0,.25); }
+  .hero h1 { font-size:56px; line-height:1.07; letter-spacing:-.005em; margin:24px 0 8px; font-weight:700; }
+  .hero p { font-size:24px; color:var(--muted); margin:0 0 28px; }
+  .button { display:inline-block; background:var(--fg); color:var(--bg); padding:12px 24px; border-radius:980px; font-weight:500; }
+  .button:hover { text-decoration:none; opacity:.85; }
+  .platforms { font-size:14px; color:var(--muted); margin-top:14px; }
+  .banner { width:100%; display:block; border-radius:18px; margin:24px 0 72px; }
+  section { padding:0 0 72px; }
+  h2 { font-size:40px; line-height:1.1; margin:0 0 28px; font-weight:700; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); gap:16px; }
+  .card { background:var(--card); border-radius:18px; padding:28px; }
+  .card h3 { margin:0 0 6px; font-size:19px; }
+  .card p { margin:0; color:var(--muted); }
+  details { border-bottom:1px solid var(--line); padding:18px 0; }
+  details:first-of-type { border-top:1px solid var(--line); }
+  summary { cursor:pointer; font-weight:600; }
+  details p { color:var(--muted); margin:10px 0 0; }
+  footer { border-top:1px solid var(--line); padding:24px 0 40px; font-size:12px; color:var(--muted); }
+  footer .wrap { display:flex; justify-content:space-between; flex-wrap:wrap; gap:12px; }
+  @media (max-width:640px) { .hero h1 { font-size:40px; } .hero p { font-size:20px; } h2 { font-size:32px; } }
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="brand" href="#"><img src="icon.png" alt="">lowKey</a>
+  <div class="links"><a href="#features">Features</a><a href="#support">Support</a><a href="#privacy">Privacy</a></div>
+</div></nav>
+
+<main class="wrap">
+  <div class="hero">
+    <img class="icon" src="icon.png" alt="lowKey app icon">
+    <h1>lowKey</h1>
+    <p>The key and BPM of every track.<br>Private, on your device.</p>
+    <!-- TODO: replace # with the App Store link once the app is live -->
+    <a class="button" href="#">Download on the App Store</a>
+    <div class="platforms">iPhone · iPad · Mac</div>
+  </div>
+
+  <img class="banner" src="header.jpg" alt="">
+
+  <section id="features">
+    <h2>Simple. Fast. Private.</h2>
+    <div class="grid">
+      <div class="card"><h3>Key and tempo</h3><p>Detects key and BPM for WAV, AIFF, FLAC, M4A and MP3.</p></div>
+      <div class="card"><h3>Camelot notation</h3><p>Keys shown the way DJs mix harmonically.</p></div>
+      <div class="card"><h3>Your files stay put</h3><p>lowKey never copies, moves or deletes your files. Collections are virtual.</p></div>
+      <div class="card"><h3>Learns from you</h3><p>Correct a key and lowKey gets more accurate over time.</p></div>
+      <div class="card"><h3>Rename, if you want</h3><p>Optionally add key and BPM to file names. One tap to revert.</p></div>
+      <div class="card"><h3>Fully offline</h3><p>All analysis runs on your device. Nothing is uploaded, ever.</p></div>
+    </div>
+  </section>
+
+  <section id="support">
+    <h2>Support</h2>
+    <details><summary>Does removing a folder delete my files?</summary>
+      <p>No. Removing a folder, file or collection from lowKey only removes its key and tempo results. Your files stay on your device.</p></details>
+    <details><summary>What does the free version include?</summary>
+      <p>Analysis of up to 3 folders (25 tracks each) and 25 single files. A one-time purchase unlocks unlimited analysis.</p></details>
+    <details><summary>I bought the full version on another device.</summary>
+      <p>Open Settings in lowKey and choose Restore Purchases, signed in with the same Apple Account.</p></details>
+    <details><summary>A key looks wrong.</summary>
+      <p>Correct it in the list. With “Learn from corrections” on in Settings, lowKey uses your fixes to improve future results.</p></details>
+    <details><summary>Does lowKey collect any data?</summary>
+      <p>No. Audio is analyzed on your device and never leaves it.</p></details>
+    <p style="margin-top:28px">Still need help? Write to <a href="mailto:aka.hart.prods@gmail.com">aka.hart.prods@gmail.com</a>.</p>
+  </section>
+  <section id="privacy">
+    <h2>Privacy Policy</h2>
+    <p style="color:var(--muted)">Effective December 9, 2026</p>
+    <p>lowKey does not collect, store or share any personal data. There are no accounts, no analytics, no ads and no tracking.</p>
+    <p><strong>Your audio files.</strong> All analysis runs on your device. Your files and their contents are never uploaded or sent anywhere. lowKey only reads files and folders you choose to add.</p>
+    <p><strong>Data on your device.</strong> Key and tempo results, collections and settings are saved locally in the app's own storage. Deleting the app removes them.</p>
+    <p><strong>Purchases.</strong> The optional in-app purchase is handled entirely by Apple through the App Store. lowKey receives no payment or personal information. See <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
+    <p><strong>Children.</strong> lowKey collects no data from anyone, including children.</p>
+    <p><strong>Changes.</strong> Updates to this policy will be posted on this page with a new effective date.</p>
+    <p>Questions? Write to <a href="mailto:aka.hart.prods@gmail.com">aka.hart.prods@gmail.com</a>.</p>
+  </section>
+</main>
+
+<footer><div class="wrap">
+  <span>Copyright © 2026 Fabio Antonucci. All rights reserved.</span>
+  <span>App Store is a service mark of Apple Inc.</span>
+</div></footer>
+</body>
+</html>
